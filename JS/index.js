@@ -29,3 +29,8 @@ const livrosCategorizados = {
     lendo: [4],
     queroler: [2, 6, 7, 8, 9]
 };
+
+/* Função para excluir livros */
+function excluirLivro(id) {
+  
+}
