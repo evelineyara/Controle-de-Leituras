@@ -1,4 +1,5 @@
-/* Base do projeto em JavaScript */
+/*-------- Base do projeto em JavaScript --------*/
+/* Dados dos livros - cada um com ID único. */
 
 const livros = [
     {id: 1, titulo: "A Revolução dos Bichos", autor: "George Orwell", ano: 1945, paginas:100, categoria: "Ficção"},
@@ -18,6 +19,13 @@ const livros = [
     {id: 8, titulo: "O Senhor dos Anéis", autor: "J.R.R. Tolkien", ano: 1954, paginas:1216, categoria: "Fantasia"},
 
     {id: 9, titulo: "O Hobbit", autor: "J.R.R. Tolkien", ano: 1937, paginas:310, categoria: "Fantasia"},
-    
+
     {id: 10, titulo: "Frankenstein", autor: "Mary Shelley", ano: 1818, paginas:280, categoria: "Terror"},
 ];
+
+/* Categorizar livros como: Lido, Lendo e Quero ler */
+const livrosCategorizados = {
+    lidos: [1, 3, 5, 10],
+    lendo: [4],
+    queroler: [2, 6, 7, 8, 9]
+};
