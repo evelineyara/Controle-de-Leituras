@@ -1,0 +1,23 @@
+/* Base do projeto em JavaScript */
+
+const livros = [
+    {id: 1, titulo: "A Revolução dos Bichos", autor: "George Orwell", ano: 1945, paginas:100, categoria: "Ficção"},
+
+    {id: 2, titulo: "1984", autor: "George Orwell", ano: 1949, paginas:328, categoria: "Ficção"},
+
+    {id: 3, titulo: "Á Metamorfose", autor: "Franz Kafka", ano: 1915, paginas:100, categoria: "Ficção"},
+
+    {id: 4, titulo: "Crime e Castigo", autor: "Fiódor Dostoiévski", ano: 1866, paginas:500, categoria: "Ficção"},
+
+    {id: 5, titulo: "Gente Pobre", autor: "Fiódor Dostoiévski", ano: 1846, paginas:192, categoria: "Ficção"},
+
+    {id: 6, titulo: "Crepúsculo", autor: "Stephenie Meyer", ano: 2005, paginas:498, categoria: "Romance"},
+
+    {id: 7, titulo: "IT", autor: "Stephen King", ano: 1986, paginas:1138, categoria: "Terror"},
+
+    {id: 8, titulo: "O Senhor dos Anéis", autor: "J.R.R. Tolkien", ano: 1954, paginas:1216, categoria: "Fantasia"},
+
+    {id: 9, titulo: "O Hobbit", autor: "J.R.R. Tolkien", ano: 1937, paginas:310, categoria: "Fantasia"},
+    
+    {id: 10, titulo: "Frankenstein", autor: "Mary Shelley", ano: 1818, paginas:280, categoria: "Terror"},
+];
