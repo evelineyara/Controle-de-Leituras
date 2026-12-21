@@ -23,6 +23,8 @@ const livros = [
     {id: 10, titulo: "Frankenstein", autor: "Mary Shelley", ano: 1818, paginas:280, categoria: "Terror"},
 ];
 
+localStorage.setItem('livros', JSON.stringify(livros)); /* Salvar livros no localStorage */
+
 /* Categorizar livros como: Lido, Lendo e Quero ler */
 const livrosCategorizados = {
     lidos: [1, 3, 5, 10],
@@ -34,3 +36,16 @@ const livrosCategorizados = {
 function excluirLivro(id) {
   
 }
+
+/* ----- window.localStorage -----
+
+        .setItem() - salvar dados no localStorage
+
+        .getItem() - pegar dados do localStorage
+
+        .removeItem() - remover dados do localStorage
+
+        .clear() - limpar todos os dados do localStorage
+*/
+
+console.log("Livros salvos no localStorage:", JSON.parse(localStorage.getItem('livros')));
