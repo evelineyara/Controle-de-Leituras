@@ -47,5 +47,3 @@ function excluirLivro(id) {
 
         .clear() - limpar todos os dados do localStorage
 */
-
-console.log("Livros salvos no localStorage:", JSON.parse(localStorage.getItem('livros')));
