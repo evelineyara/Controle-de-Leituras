@@ -23,7 +23,8 @@ const livros = [
     {id: 10, titulo: "Frankenstein", autor: "Mary Shelley", ano: 1818, paginas:280, categoria: "Terror"},
 ];
 
-localStorage.setItem('livros', JSON.stringify(livros)); /* Salvar livros no localStorage */
+/* Salvar livros no localStorage */
+localStorage.setItem('livros', JSON.stringify(livros)); 
 
 /* Categorizar livros como: Lido, Lendo e Quero ler */
 const livrosCategorizados = {
@@ -32,18 +33,9 @@ const livrosCategorizados = {
     queroler: [2, 6, 7, 8, 9]
 };
 
+localStorage.setItem('livrosCategorizados', JSON.stringify(livrosCategorizados));
+
 /* Função para excluir livros */
-function excluirLivro(id) {
-  
+function excluirLivroCategorizados(id) {
+    return livros.filter((livro) => livro.id !== id);
 }
-
-/* ----- window.localStorage -----
-
-        .setItem() - salvar dados no localStorage
-
-        .getItem() - pegar dados do localStorage
-
-        .removeItem() - remover dados do localStorage
-
-        .clear() - limpar todos os dados do localStorage
-*/
