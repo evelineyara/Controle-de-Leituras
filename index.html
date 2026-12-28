@@ -7,8 +7,60 @@
     <link rel="shortcut icon" href="books-icons/magic-book.ico" type="image/x-icon">
 </head>
 <body>
-<h1>Controle de Leituras</h1>
-<ul id="livros-lista"></ul>
+    <header>
+        <img src="books-icons/magic-book.ico" class="logo" alt="logo imagem de livro mágico" width="30" height="30">
+        <h1>Controle de Leituras</h1>
+
+        <ul class="menu">
+            <li>
+                <a href="index.html">Início</a>
+            </li>
+
+            <li>
+                <a href="adicionar.html">Adicionar Livro</a>
+            </li>
+
+            <li>
+                <a href="categorias.html">Categorias</a>
+
+                <ul class="submenu">
+                    <li>
+                        <a href="categorias.html#lendo">Lendo</a>
+                    </li>
+
+                    <li>
+                        <a href="categorias.html#lidos">Lidos</a>
+                    </li>
+
+                    <li>
+                        <a href="categorias.html#queroler">Quer ler</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </header>
+
+    <main>
+        <h2>Livros</h2>
+        <ul class="categorias-leitura">
+            <li>
+                <a href="ficção.html">Ficção</a>
+            </li>
+
+            <li>
+                <a href="romance.html">Romance</a>
+            </li>
+
+            <li>
+                <a href="terror.html">Terror</a>
+            </li>
+
+            <li>
+                <a href="fantasia.html">Fantasia</a>
+            </li>
+        </ul>
+        <ul id="livros-lista"></ul>
+    </main>
 
 <!--- Carrega o script JavaScript de forma assíncrona (async)--->
 <script async src="JS/script.js"></script>
