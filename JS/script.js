@@ -44,14 +44,14 @@ function excluirLivrosCategorizados(id) {
 /** Salvar função de exclusão no localStorage */
 localStorage.setItem('excluirLivrosCategorizados', JSON.stringify(excluirLivrosCategorizados));
 
-/* ----- Função para exibir livros no HTML -----*/
+/* -----> Exibir livros na página HTML <-----*/
 const livrosLista = document.getElementById('livros-lista');
 
 livros.forEach((livro) => {
     const item = document.createElement("li"); 
     /* Cria um novo item de lista (li) */
 
-    item.textContent = `${livro.titulo} - ${livro.autor} (${livro.ano}) - ${livro.paginas} páginas - Categoria: ${livro.categoria}`;
+    item.textContent = `${livro.titulo} - ${livro.autor} (${livro.ano}) - ${livro.paginas} páginas | Categoria: ${livro.categoria}`;
     /* Coloca o texto dentro da lista (li) */
 
     livrosLista.appendChild(item);
