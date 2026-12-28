@@ -41,9 +41,6 @@ function excluirLivrosCategorizados(id) {
     return livros.filter((livro) => livro.id !== id);
 }
 
-/** Salvar função de exclusão no localStorage */
-localStorage.setItem('excluirLivrosCategorizados', JSON.stringify(ListaAtualizada));
-
 
 /* -----> Exibir livros na página HTML <-----*/
 const livrosLista = document.getElementById('livros-lista');
