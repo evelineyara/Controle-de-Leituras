@@ -33,9 +33,13 @@ const livrosCategorizados = {
     queroler: [2, 6, 7, 8, 9]
 };
 
+/** Salvar livros categorizados no localStorage */
 localStorage.setItem('livrosCategorizados', JSON.stringify(livrosCategorizados));
 
 /* Função para excluir livros */
-function excluirLivroCategorizados(id) {
+function excluirLivrosCategorizados(id) {
     return livros.filter((livro) => livro.id !== id);
 }
+
+/** Salvar função de exclusão no localStorage */
+localStorage.setItem('excluirLivrosCategorizados', JSON.stringify(excluirLivrosCategorizados));
