@@ -42,7 +42,8 @@ function excluirLivrosCategorizados(id) {
 }
 
 /** Salvar função de exclusão no localStorage */
-localStorage.setItem('excluirLivrosCategorizados', JSON.stringify(excluirLivrosCategorizados));
+localStorage.setItem('excluirLivrosCategorizados', JSON.stringify(ListaAtualizada));
+
 
 /* -----> Exibir livros na página HTML <-----*/
 const livrosLista = document.getElementById('livros-lista');
