@@ -6,7 +6,7 @@ const livros = [
 
     {id: 2, titulo: "1984", autor: "George Orwell", ano: 1949, paginas:328, categoria: "Ficção"},
 
-    {id: 3, titulo: "Á Metamorfose", autor: "Franz Kafka", ano: 1915, paginas:100, categoria: "Ficção"},
+    {id: 3, titulo: "A Metamorfose", autor: "Franz Kafka", ano: 1915, paginas:100, categoria: "Ficção"},
 
     {id: 4, titulo: "Crime e Castigo", autor: "Fiódor Dostoiévski", ano: 1866, paginas:500, categoria: "Ficção"},
 
