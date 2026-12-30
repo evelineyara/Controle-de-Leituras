@@ -48,7 +48,7 @@ function adicionarLivro(livro) {
 }
 
 
-/*--------------------------------------------*/
+
 /* ----- Exibir livros na página HTML -----*/
 const livrosLista = document.getElementById('livros-lista');
 
