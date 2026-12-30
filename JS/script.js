@@ -41,14 +41,20 @@ function excluirLivrosCategorizados(id) {
     return livros.filter((livro) => livro.id !== id);
 }
 
-/* Função para adicionar livros */
-function adicionarLivro(livro) {
-    livros.push(livro);
-    localStorage.setItem('livros', JSON.stringify(livros));
+/* Chamando a função para adicionar um novo livro */
+function adicionarNovoLivro() {
+    const novoLivro = {
+        id: livros.length + 1,
+        titulo: document.getElementById('titulo').value,
+        autor: document.getElementById('autor').value,
+        ano: parseInt(document.getElementById('ano').value),
+        paginas: parseInt(document.getElementById('paginas').value),
+        categoria: document.getElementById('categoria').value
+    };
+    adicionarLivro(novoLivro);
 }
 
-
-
+/*--------------------------------------------*/
 /* ----- Exibir livros na página HTML -----*/
 const livrosLista = document.getElementById('livros-lista');
 
