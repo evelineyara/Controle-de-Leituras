@@ -41,8 +41,15 @@ function excluirLivrosCategorizados(id) {
     return livros.filter((livro) => livro.id !== id);
 }
 
+/* Função para adicionar livros */
+function adicionarLivro(livro) {
+    livros.push(livro);
+    localStorage.setItem('livros', JSON.stringify(livros));
+}
 
-/* -----> Exibir livros na página HTML <-----*/
+
+/*--------------------------------------------*/
+/* ----- Exibir livros na página HTML -----*/
 const livrosLista = document.getElementById('livros-lista');
 
 livros.forEach((livro) => {
