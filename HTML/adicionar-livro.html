@@ -8,6 +8,22 @@
     <script defer type="module" src="../JS/script.js"></script>
 </head>
 <body>
-    
+    <!-- Formulário para adicionar um novo livro -->
+    <form id="form-livro">
+        <input type="text" id="titulo" placeholder="Título do livro" required>
+
+        <input type="text" id="autor" placeholder="Autor do livro" required>
+
+        <input type="number" id="ano" placeholder="Ano de publicação" required>
+
+        <input type="number" id="paginas" placeholder="Número de páginas" required>
+
+        <input type="text" id="categoria" placeholder="Categoria do livro" required>
+
+        <button type="submit">Adicionar Livro</button>
+    </form>
+
+    <ul id="livros-lista"></ul>
+
 </body>
 </html>
